@@ -1,0 +1,29 @@
+nildata 1
+object
+  schema is "djinn.project.v1"
+  name is "nilf-lsp"
+  version is "v1-rc.1"
+  build is an object
+    driver is "cmake-unit"
+    target is "nillsp"
+    packageFiles is an array
+      item is "CMakeLists.txt"
+      item is "SECURITY.md"
+      item is "contributors.md"
+      item is "docs"
+      item is "interpolated_text.hpp"
+      item is "json_rpc.cpp"
+      item is "json_rpc.hpp"
+      item is "lsp_handlers.cpp"
+      item is "lsp_handlers.hpp"
+      item is "lsp_server.cpp"
+      item is "lsp_server.hpp"
+      item is "main.cpp"
+      item is "matrix_parser.cpp"
+      item is "matrix_parser.hpp"
+      item is "ny_parser.cpp"
+      item is "ny_parser.hpp"
+      item is "readme.md"
+    end array
+  end object
+end object
